@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="es" data-font="normal" data-contrast="normal">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Vitalis, portal académico de educación para la salud y preparación de consultas. Sin cuentas ni información sensible.">
+  <!-- CSP local: protege el prototipo estático; ningún formulario o API transmite datos. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; media-src 'none'; worker-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light">
+  <title>Vitalis | Salud cercana, aprendizaje para todos</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Saltar al contenido</a>
+  <!-- Encabezado institucional ficticio y controles de accesibilidad globales. -->
+  <header class="header" id="inicio">
+    <div class="topline">
+      <div class="wrap top-inner">
+        <span class="top-message"><span class="status-dot" aria-hidden="true"></span> Portal de bienestar y educación en salud</span>
+        <div class="access-tools" aria-label="Preferencias de lectura">
+          <button type="button" id="font-toggle" class="utility" aria-label="Aumentar tamaño del texto">A<span class="small-a">+</span> <span id="font-label">Texto</span></button>
+          <button type="button" id="contrast-toggle" class="utility" aria-pressed="false"><span aria-hidden="true">◐</span> Contraste</button>
+        </div>
+      </div>
+    </div>
+    <div class="wrap nav-inner">
+      <a href="#inicio" class="brand" aria-label="Vitalis, inicio"><span class="brand-icon" aria-hidden="true">♥</span><span class="brand-text">vitalis<span>.salud</span><small>Bienestar para todas las edades</small></span></a>
+      <nav aria-label="Navegación principal">
+        <a href="#aprende">Aprender</a><a href="#consulta">Mi consulta</a><a href="#medicacion">Mi rutina</a><a href="#datos">Mi actividad</a><a href="#reto">Retos</a>
+      </nav>
+      <a class="button nav-cta" href="#medicacion"><span aria-hidden="true">+</span> Organizar mi salud</a>
+    </div>
+  </header>
+  <main id="main">
+    <!-- Portada humana: fotografía editorial ficticia y acceso directo a las herramientas. -->
+    <section class="hero">
+      <div class="wrap hero-layout">
+        <div class="hero-content">
+          <span class="eyebrow"><span class="mini-cross" aria-hidden="true">+</span> SALUD CERCA DE TI</span>
+          <h1>El cuidado<br>comienza con <em>conocimiento.</em></h1>
+          <p class="hero-description">Organiza tu actividad, tus horarios y la preparación de tus consultas. Un espacio para jóvenes, adultos y personas mayores.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#aprende">Comenzar a aprender <span aria-hidden="true">→</span></a>
+            <a class="button secondary" href="#consulta">Preparar mi consulta</a>
+          </div>
+          <div class="hero-assurance"><span aria-hidden="true">✓</span> Sin cuenta · Registros en esta sesión</div>
+        </div>
+        <div class="hero-visual">
+          <img src="images/care.webp" width="1536" height="1024" alt="Una profesional de enfermería explica información a familiares de distintas generaciones en una sala clínica luminosa. Fotografía ilustrativa." fetchpriority="high">
+          <div class="visual-caption"><span class="caption-heart" aria-hidden="true">♥</span><div><strong>El paciente, primero</strong><small>Información clara y cuidado con respeto.</small></div></div>
+        </div>
+      </div>
+    </section>
+    <div class="wrap notice"><span class="notice-icon" aria-hidden="true">i</span><p><strong>Herramientas de organización, no un servicio médico.</strong> Los registros los ingresas tú y se mantienen solo en esta sesión. No se reservan citas ni se indican tratamientos. Puedes imprimir tu plan antes de salir. Ante una necesidad real de salud, consulta a un profesional o servicio autorizado.</p></div>
+    <!-- Atajos funcionales: cada tarjeta conduce a una acción real de la página. -->
+    <section class="wrap quick-section" aria-label="Herramientas de salud">
+      <div class="quick-grid">
+        <a class="quick-card mint" href="#consulta"><span class="tile-icon" aria-hidden="true">✓</span><div><h2>Prepara tu consulta</h2><p>Organiza lo que necesitas hablar.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+        <a class="quick-card sky" href="#datos"><span class="tile-icon" aria-hidden="true">↗</span><div><h2>Registra tu actividad</h2><p>Visualiza tus propios registros.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+        <a class="quick-card coral" href="#reto"><span class="tile-icon" aria-hidden="true">♥</span><div><h2>Reta tu conocimiento</h2><p>Practica con situaciones cotidianas.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+    <!-- Aula de salud: los perfiles modifican los contenidos y la lista de preparación. -->
+    <section id="aprende" class="wrap section">
+      <div class="section-heading"><div><p class="overline">AULA DE SALUD</p><h2>Aprender a cuidarnos</h2><p>Elige una etapa de vida para explorar contenidos y ejemplos pensados para ella.</p></div></div>
+      <div class="profile-tabs" role="group" aria-label="Etapa de vida">
+        <button type="button" data-profile="young" aria-pressed="false"><span class="profile-symbol" aria-hidden="true">✦</span><span>Jóvenes<small>Aprende y pregunta</small></span></button>
+        <button type="button" data-profile="adult" aria-pressed="true"><span class="profile-symbol" aria-hidden="true">♥</span><span>Adultos<small>Organiza tu cuidado</small></span></button>
+        <button type="button" data-profile="senior" aria-pressed="false"><span class="profile-symbol" aria-hidden="true">+</span><span>Adultos mayores<small>Acompañamiento y claridad</small></span></button>
+      </div>
+      <div class="learning-heading"><h3 id="learning-title">Contenidos para adultos</h3><span id="profile-status" class="small-label" aria-live="polite">3 temas para explorar</span></div>
+      <div id="lesson-grid" class="lesson-grid" aria-label="Contenidos recomendados"></div>
+      <p class="source-note">Contenido educativo basado en <a href="https://www.who.int/es/news-room/fact-sheets/detail/health-literacy" target="_blank" rel="noopener noreferrer">OMS: alfabetización en salud</a> y <a href="https://medlineplus.gov/spanish/talkingwithyourdoctor.html" target="_blank" rel="noopener noreferrer">MedlinePlus: hablar con profesionales de salud</a>.</p>
+    </section>
+    <!-- Preparación de consulta: checklist explícito sin datos personales ni almacenamiento. -->
+    <section id="consulta" class="consult-section section">
+      <div class="wrap">
+        <div class="section-heading"><div><p class="overline">ANTES DE IR</p><h2>Tu consulta, mejor preparada</h2><p>Marca los pasos que ya tienes listos. No escribas aquí nombres, síntomas ni medicamentos.</p></div><a class="text-link" href="#agenda">Organizar una cita →</a></div>
+        <div class="consult-grid">
+          <div class="consult-image"><img src="images/consulta.webp" width="1536" height="1024" loading="lazy" alt="Enfermera escucha a una paciente mayor durante una conversación clínica. Imagen ilustrativa."><div class="consult-caption"><strong>Comprender también es cuidarse.</strong><p>Haz preguntas y solicita explicaciones claras durante una consulta real.</p></div></div>
+          <div class="surface checklist-card">
+            <div class="card-top"><div><h3 id="checklist-title">Lista de preparación</h3><p id="checklist-subtitle">Para adultos · 5 pasos</p></div><span id="check-count" class="count-badge">0/5</span></div>
+            <progress id="check-progress" max="5" value="0" aria-label="Avance de la lista de preparación"></progress>
+            <div class="progress-row"><span id="check-status" role="status">No hay pasos marcados.</span><strong id="check-percent">0 %</strong></div>
+            <div id="checklist" class="checklist"></div>
+            <div class="check-actions"><button type="button" class="button secondary" id="reset-check">Reiniciar</button><button type="button" class="button primary" id="print-guide">Imprimir mi guía</button></div>
+            <p class="muted small">Tus marcas desaparecen al recargar. La impresión es local: no se almacena ni envía información.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Agenda personal: validación, revisión y organización local de una cita confirmada. -->
+    <section id="agenda" class="wrap section">
+      <div class="section-heading"><div><p class="overline">PLANIFICADOR PERSONAL</p><h2>Organiza tu próxima cita</h2><p>Anota una cita que ya haya sido confirmada por tu prestador. Aquí solo organizas sus datos básicos.</p></div></div>
+      <div class="agenda-grid">
+        <div class="surface agenda-card">
+          <ol class="steps" aria-label="Etapas de organización">
+            <li id="stage-1" class="active" aria-current="step"><span>1</span> Registrar</li><li id="stage-2"><span>2</span> Revisar</li><li id="stage-3"><span>3</span> Organizar</li>
+          </ol>
+          <form id="appointment-form" novalidate>
+            <div class="field"><label for="service">Tipo de atención</label><select id="service" required><option value="">Selecciona un servicio</option><option value="general">Medicina general</option><option value="wellness">Enfermería</option><option value="prevention">Control preventivo</option><option value="access">Otro servicio</option></select></div>
+            <div class="fields-two"><div class="field"><label for="appointment-date">Fecha de la cita</label><input type="date" id="appointment-date" required><small id="date-hint">Desde hoy hasta 365 días.</small></div><div class="field"><label for="appointment-time">Hora de la cita</label><input type="time" id="appointment-time" required></div></div>
+            <label class="consent"><input type="checkbox" id="demo-consent" required><span>Confirmo que mi cita ya fue asignada por el prestador; el portal no realizará ninguna reserva.</span></label>
+            <p id="form-feedback" class="feedback" role="status">Completa los campos para continuar.</p>
+            <div class="form-actions"><button class="button primary" type="submit">Revisar datos <span aria-hidden="true">→</span></button><button class="button secondary" type="reset">Limpiar</button></div>
+          </form>
+          <div id="review-panel" hidden tabindex="-1"><h3>Revisa los datos de tu cita</h3><dl id="review-details" class="review-details"></dl><p>Guarda la organización de tu cita en esta sesión. No se enviará información al prestador.</p><div class="form-actions"><button type="button" class="button primary" id="confirm-demo">Añadir a mi plan</button><button type="button" class="button secondary" id="edit-demo">Volver a editar</button></div></div>
+          <div id="success-panel" hidden tabindex="-1"><div class="success-symbol" aria-hidden="true">✓</div><h3>¡Cita organizada!</h3><p id="success-details"></p><p class="feedback success">La cita se añadió al plan de esta sesión. No se envió ni se reservó nada.</p><button type="button" class="button primary" id="new-demo">Organizar otra cita</button></div>
+        </div>
+        <aside class="surface info-card"><div class="big-icon" aria-hidden="true">+</div><h3>Lo que debes saber</h3><ul class="guide-list"><li><strong>Elige el servicio adecuado.</strong><span>En una cita real, consulta al prestador sobre la atención disponible.</span></li><li><strong>Verifica fecha y hora.</strong><span>Revisa las condiciones antes de confirmar.</span></li><li><strong>Protege tu información.</strong><span>Usa únicamente canales oficiales para información personal.</span></li></ul><div class="info-foot">Esta herramienta no pertenece a una clínica, hospital ni EPS.</div></aside>
+      </div>
+    </section>
+    <!-- Organización diaria: horarios ya prescritos, sin dosis ni sugerencias de tratamiento. -->
+    <section id="medicacion" class="consult-section section">
+      <div class="wrap">
+        <div class="section-heading"><div><p class="overline">ORGANIZACIÓN DIARIA</p><h2>Mi rutina y horarios</h2><p>Prepara un plan personal para el día, con tareas y horarios ya establecidos por ti o tu profesional.</p></div><span class="data-badge">Solo esta sesión</span></div>
+        <div class="daily-grid">
+          <div class="surface daily-card">
+            <div class="card-top"><div><h3>Horario de medicación</h3><p>Organización de tratamientos previamente prescritos</p></div><span class="big-icon med-icon" aria-hidden="true">+</span></div>
+            <p class="advice-note">Usa una referencia como A, B o C, no el nombre real. Registra únicamente la hora prescrita. No modifiques ni repitas una dosis por lo que muestre la página. Consulta al profesional o farmacéutico si tienes dudas.</p>
+            <form id="med-form" novalidate>
+              <div class="fields-two"><div class="field"><label for="med-alias">Referencia privada</label><select id="med-alias" required><option value="">Elige A, B o C...</option><option value="A">Medicamento A</option><option value="B">Medicamento B</option><option value="C">Medicamento C</option><option value="D">Medicamento D</option><option value="E">Medicamento E</option></select></div><div class="field"><label for="med-time">Hora indicada</label><input id="med-time" type="time" required></div></div>
+              <button type="submit" class="button primary">Añadir horario</button>
+              <p id="med-feedback" class="feedback" role="status">Aún no hay horarios añadidos.</p>
+            </form>
+            <div class="schedule-header"><h4>Horarios de hoy</h4><strong id="med-count">0/0 marcados</strong></div>
+            <ul id="med-list" class="med-list"></ul>
+            <p class="small">Este registro no confirma una toma ni sustituye una alarma o receta. Se borra al recargar o cerrar; no envía notificaciones.</p>
+            <p class="source-note"><a href="https://medlineplus.gov/spanish/ency/patientinstructions/000600.htm" target="_blank" rel="noopener noreferrer">MedlinePlus: organizar medicamentos →</a></p>
+          </div>
+          <div class="surface daily-card daily-routine"><div class="card-top"><div><h3>Plan de hábitos y organización</h3><p>Marca lo que hayas realizado hoy.</p></div><span class="big-icon coral-icon med-icon" aria-hidden="true">♥</span></div>
+            <progress id="daily-progress" value="0" max="4" aria-label="Avance de las tareas diarias"></progress>
+            <div class="progress-row"><span id="daily-status" role="status">0 de 4 tareas</span><strong id="daily-percent">0 %</strong></div>
+            <div id="daily-checks" class="checklist">
+              <label class="check-row"><input type="checkbox"><span>Organicé los horarios de mi día.</span></label>
+              <label class="check-row"><input type="checkbox"><span>Registré una actividad o mi descanso.</span></label>
+              <label class="check-row"><input type="checkbox"><span>Revisé mis preguntas para una consulta.</span></label>
+              <label class="check-row"><input type="checkbox"><span>Consulté una fuente de salud confiable.</span></label>
+            </div>
+            <div class="form-actions"><button type="button" class="button secondary" id="reset-daily">Reiniciar tareas</button><button type="button" class="button primary" id="print-daily-plan">Imprimir plan</button></div>
+            <p class="small routine-note">Es una lista de organización, no una puntuación clínica ni un objetivo de tratamiento.</p>
+            <a href="#datos" class="text-link">Registrar actividad o descanso →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Registro real introducido por el usuario: datos de sesión, tabla alternativa y gráfico. -->
+    <section id="datos" class="data-section section">
+      <div class="wrap">
+        <div class="section-heading"><div><p class="overline">SEGUIMIENTO DE ACTIVIDAD</p><h2>Tu actividad y descanso</h2><p>Registra tus minutos de movimiento o tus horas de descanso; observa tendencias de tus propios datos.</p></div><span class="data-badge">Tus registros</span></div>
+        <div class="data-grid">
+          <div class="surface chart-card">
+            <div class="chart-top"><div><h3 id="chart-title">Movimiento diario</h3><p id="chart-subtitle">Sin registros · 7 días</p></div><div class="segments" role="group" aria-label="Periodo"><button type="button" data-period="7" aria-pressed="true">7 días</button><button type="button" data-period="14" aria-pressed="false">14 días</button></div></div>
+            <div class="segments chart-metrics" role="group" aria-label="Indicador del registro"><button type="button" data-metric="movement" aria-pressed="true">Movimiento</button><button type="button" data-metric="rest" aria-pressed="false">Descanso</button></div>
+            <form id="record-form" class="record-form" novalidate>
+              <div class="field"><label for="record-date">Día del registro</label><input type="date" id="record-date" required></div>
+              <div class="field"><label for="record-value" id="record-label">Minutos que realizaste</label><input type="number" id="record-value" min="0" max="1440" step="1" required placeholder="Ej. 25"></div>
+              <button type="submit" class="button primary">Registrar</button>
+            </form><p id="record-feedback" class="feedback" role="status">Registra un día de los últimos 14 días. Los datos no salen del navegador.</p>
+            <div class="stat-grid" aria-live="polite"><div><span>Promedio</span><strong id="average">—</strong></div><div><span>Mayor valor</span><strong id="maximum">—</strong></div><div><span>Menor valor</span><strong id="minimum">—</strong></div></div>
+            <div class="chart-wrap"><canvas id="wellness-chart" width="650" height="260" role="img" aria-label="Gráfica de registros de actividad y descanso"><p>Consulta la tabla de valores a continuación.</p></canvas></div>
+            <p id="chart-summary" class="chart-summary">Añade un registro para comenzar.</p>
+            <details class="data-table"><summary>Consultar tabla de datos accesible</summary><table><caption class="sr-only">Serie de valores registrados</caption><thead><tr><th scope="col">Día</th><th id="table-unit" scope="col">Valor</th><th scope="col">Acción</th></tr></thead><tbody id="series-body"></tbody></table></details><div class="form-actions"><button type="button" id="clear-records" class="button secondary clear-records">Borrar registros de esta serie</button><button type="button" id="print-records" class="button secondary clear-records">Imprimir mi plan y registros</button></div>
+          </div>
+          <aside class="surface interpretation"><span class="big-icon coral-icon" aria-hidden="true">♥</span><h3>Comprende tus registros</h3><p>La información requiere contexto. Un valor aislado no indica que alguien esté sano o enfermo.</p><div class="interpret-row"><strong>Promedio</strong><span>Resume los valores del periodo.</span></div><div class="interpret-row"><strong>Máximo y mínimo</strong><span>Muestran los extremos observados.</span></div><div class="interpret-row"><strong>Cambiar periodo</strong><span>Permite comparar tus registros recientes.</span></div><p id="interpret-question" class="prompt-box"></p>
+            <div class="timer-card"><h3>Cronómetro de actividad</h3><p>Registra el tiempo de una actividad que hayas elegido, según tus capacidades. No hay una duración prescrita.</p><output id="timer-display" class="timer-display" aria-label="Tiempo transcurrido">00:00</output><div class="timer-actions"><button type="button" id="timer-toggle" class="button primary">Iniciar</button><button type="button" id="timer-reset" class="button secondary">Reiniciar</button></div><button type="button" id="timer-use" class="button secondary" disabled>Usar minutos transcurridos</button><p id="timer-status" class="small" role="status">El cronómetro está detenido.</p></div><p class="source-note">La OMS destaca los beneficios de la actividad física para la salud y diferencia sus recomendaciones según edad y necesidades. <a href="https://www.who.int/es/news-room/fact-sheets/detail/physical-activity" target="_blank" rel="noopener noreferrer">Consultar sus orientaciones →</a></p></aside>
+        </div>
+      </div>
+    </section>
+    <!-- Retos situacionales: banco de preguntas por público, opciones variables y explicación. -->
+    <section id="reto" class="wrap section quiz-section">
+      <div class="section-heading"><div><p class="overline">APRENDIZAJE ACTIVO</p><h2>Decisiones que cuidan</h2><p>Resuelve situaciones de la vida cotidiana y aprende de cada respuesta.</p></div><span class="data-badge">Sin temporizador</span></div>
+      <div class="quiz-layout">
+        <div class="surface quiz-card">
+          <div class="quiz-meta"><span id="quiz-counter">Pregunta 1 de 4</span><span id="quiz-score" class="count-badge">0 aciertos</span></div>
+          <progress id="quiz-progress" max="4" value="0" aria-label="Avance del reto"></progress>
+          <h3 id="quiz-question" tabindex="-1">Cargando reto...</h3><div id="quiz-options" class="quiz-options"></div>
+          <div id="quiz-feedback" class="feedback" role="status">Selecciona la respuesta que consideres más adecuada.</div>
+          <div class="quiz-actions"><button type="button" id="quiz-next" class="button primary" disabled>Siguiente pregunta →</button><button type="button" id="quiz-reset" class="button secondary">Nuevo reto</button></div>
+        </div>
+        <aside class="quiz-side"><div class="quiz-side-icon" aria-hidden="true">♥</div><h3>Lo importante es aprender.</h3><p>Lee cada situación, elige una opción y revisa la explicación. Cada nuevo reto reorganiza preguntas y alternativas.</p><div class="quiz-side-profile"><span>Etapa seleccionada</span><strong id="quiz-profile">Adultos</strong><a href="#aprende">Cambiar etapa →</a></div><p class="small">El resultado evalúa conocimientos del ejercicio, no tu estado de salud.</p></aside>
+      </div>
+    </section>
+    <!-- Guía de impresión: solo datos de sesión y marcas elegidas, oculta en pantalla. -->
+    <section id="print-sheet" class="print-sheet" aria-hidden="true"><h1>VITALIS · Guía de organización personal</h1><p id="print-profile"></p><ul id="print-list"></ul><h2>Cita organizada</h2><p id="print-appointment"></p><h2>Horarios por referencia</h2><ul id="print-med"></ul><h2>Tareas diarias</h2><ul id="print-daily"></ul><h2>Registros de actividad y descanso</h2><ul id="print-records-list"></ul><p>Lleva tus preguntas al profesional. Esta guía no reemplaza una consulta. La información impresa permanece contigo.</p><p>Fuentes: MedlinePlus (hablar con su doctor y organizar medicamentos) y OMS (actividad física y alfabetización en salud).</p></section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-inner"><div><a href="#inicio" class="brand footer-brand"><span class="brand-icon" aria-hidden="true">♥</span><span class="brand-text">vitalis<span>.salud</span></span></a><p>Proyecto académico de Programación Web. Educación, accesibilidad y privacidad.</p></div><div><h3>Fuentes consultadas</h3><a href="https://www.who.int/es/news-room/fact-sheets/detail/health-literacy" target="_blank" rel="noopener noreferrer">Organización Mundial de la Salud</a><a href="https://medlineplus.gov/spanish/talkingwithyourdoctor.html" target="_blank" rel="noopener noreferrer">MedlinePlus en español</a></div><div><h3>Sobre el proyecto</h3><p>HTML · CSS · JavaScript</p><p>Ilustraciones fotográficas ficticias. Sin servicios médicos reales.</p><a href="#inicio">Volver al inicio ↑</a></div></div>
+    <div class="wrap footer-bottom">VITALIS · Proyecto académico 2026 <span>Sin cuentas, sin seguimiento publicitario.</span></div>
+  </footer>
+  <noscript><p class="noscript">Activa JavaScript para usar las herramientas interactivas. Los contenidos y vínculos informativos permanecen disponibles.</p></noscript>
+</body>
+</html>
